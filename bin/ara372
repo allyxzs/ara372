@@ -1,0 +1,53 @@
+#!/bin/sh
+# Lançador do ARA 372 — Teoria computacional de grupos em GAP.
+# Acha o GAP em $GAP_BIN, em ~/gap-ara372 (extração local dos .debs
+# do Ubuntu 24.04, sem instalar nada no sistema) ou no PATH.
+# Os argumentos vão para o núcleo na variável ARA372_ARGS, porque o
+# GAP não entrega argv de forma portável para scripts.
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+cd "$DIR" || exit 1
+if [ -z "${PATH:-}" ]; then
+  PATH="/usr/local/bin:/usr/bin:/bin"
+  export PATH
+fi
+if [ -z "${HOME:-}" ]; then
+  HOME=$(getent passwd "$(id -u)" 2>/dev/null | cut -d: -f6)
+  export HOME
+fi
+ARA372_ARGS="$*"
+export ARA372_ARGS
+
+# -q -b: sem banner nem prompt. -A: não carrega pacotes opcionais
+# (o núcleo só usa a biblioteca central). --nointeract: um erro no
+# núcleo encerra o processo em vez de cair no laço de depuração.
+# stdin fechado pelo mesmo motivo.
+# Extração local dos .debs: em $HOME/gap-ara372 ou, com ambiente
+# vazio (HOME de outro usuário), em /home/*/gap-ara372.
+GAP_EXTRACAO=""
+for candidato in "$HOME/gap-ara372" /home/*/gap-ara372; do
+  if [ -x "$candidato/usr/lib/x86_64-linux-gnu/gap/gap" ]; then
+    GAP_EXTRACAO="$candidato"
+    break
+  fi
+done
+
+if [ -n "${GAP_BIN:-}" ] && [ -x "$GAP_BIN" ]; then
+  exec "$GAP_BIN" -q -b -A --nointeract src/main.g </dev/null
+elif [ -n "$GAP_EXTRACAO" ]; then
+  GAP_LOCAL="$GAP_EXTRACAO/usr/lib/x86_64-linux-gnu/gap/gap"
+  GAP_RAIZES="$GAP_EXTRACAO/usr/share/gap;$GAP_EXTRACAO/usr/lib/gap"
+  # Workspace salvo (opcional) acelera a partida de ~2 s para ~0,4 s.
+  if [ -f "$GAP_EXTRACAO/workspace" ]; then
+    exec "$GAP_LOCAL" -l "$GAP_RAIZES" -L "$GAP_EXTRACAO/workspace" \
+      -q -b -A --nointeract src/main.g </dev/null
+  else
+    exec "$GAP_LOCAL" -l "$GAP_RAIZES" \
+      -q -b -A --nointeract src/main.g </dev/null
+  fi
+elif command -v gap >/dev/null 2>&1; then
+  exec gap -q -b -A --nointeract src/main.g </dev/null
+else
+  echo "Erro: GAP não encontrado (procurei \$GAP_BIN, ~/gap-ara372 e PATH)." >&2
+  echo "Instale com: sudo apt install gap" >&2
+  exit 1
+fi
