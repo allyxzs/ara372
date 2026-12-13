@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar o GAP
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gap
+      - name: Testes
+        run: |
+          chmod +x bin/ara372
+          make test
+      - name: Versão e demo
+        run: |
+          ./bin/ara372 --version
+          ./bin/ara372 demo
+      - name: grafico.svg determinístico
+        run: |
+          make grafico
+          git diff --exit-code assets/grafico.svg
