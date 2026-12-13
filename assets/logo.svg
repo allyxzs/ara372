@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300">
+<rect width="720" height="300" fill="#f3ead8"/>
+<rect x="36" y="30" width="300" height="240" fill="#fdf8ec" stroke="#c9b896"/>
+<circle cx="50" cy="30" r="5" fill="#f3ead8"/><circle cx="50" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="66" cy="30" r="5" fill="#f3ead8"/><circle cx="66" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="82" cy="30" r="5" fill="#f3ead8"/><circle cx="82" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="98" cy="30" r="5" fill="#f3ead8"/><circle cx="98" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="114" cy="30" r="5" fill="#f3ead8"/><circle cx="114" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="130" cy="30" r="5" fill="#f3ead8"/><circle cx="130" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="146" cy="30" r="5" fill="#f3ead8"/><circle cx="146" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="162" cy="30" r="5" fill="#f3ead8"/><circle cx="162" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="178" cy="30" r="5" fill="#f3ead8"/><circle cx="178" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="194" cy="30" r="5" fill="#f3ead8"/><circle cx="194" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="210" cy="30" r="5" fill="#f3ead8"/><circle cx="210" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="226" cy="30" r="5" fill="#f3ead8"/><circle cx="226" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="242" cy="30" r="5" fill="#f3ead8"/><circle cx="242" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="258" cy="30" r="5" fill="#f3ead8"/><circle cx="258" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="274" cy="30" r="5" fill="#f3ead8"/><circle cx="274" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="290" cy="30" r="5" fill="#f3ead8"/><circle cx="290" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="306" cy="30" r="5" fill="#f3ead8"/><circle cx="306" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="322" cy="30" r="5" fill="#f3ead8"/><circle cx="322" cy="270" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="46" r="5" fill="#f3ead8"/><circle cx="336" cy="46" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="62" r="5" fill="#f3ead8"/><circle cx="336" cy="62" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="78" r="5" fill="#f3ead8"/><circle cx="336" cy="78" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="94" r="5" fill="#f3ead8"/><circle cx="336" cy="94" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="110" r="5" fill="#f3ead8"/><circle cx="336" cy="110" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="126" r="5" fill="#f3ead8"/><circle cx="336" cy="126" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="142" r="5" fill="#f3ead8"/><circle cx="336" cy="142" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="158" r="5" fill="#f3ead8"/><circle cx="336" cy="158" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="174" r="5" fill="#f3ead8"/><circle cx="336" cy="174" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="190" r="5" fill="#f3ead8"/><circle cx="336" cy="190" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="206" r="5" fill="#f3ead8"/><circle cx="336" cy="206" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="222" r="5" fill="#f3ead8"/><circle cx="336" cy="222" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="238" r="5" fill="#f3ead8"/><circle cx="336" cy="238" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="254" r="5" fill="#f3ead8"/><circle cx="336" cy="254" r="5" fill="#f3ead8"/>
+<circle cx="36" cy="270" r="5" fill="#f3ead8"/><circle cx="336" cy="270" r="5" fill="#f3ead8"/>
+<rect x="56" y="50" width="260" height="200" fill="none" stroke="#8c2f39" stroke-width="3"/>
+<polygon points="186.0,78.0 245.0,120.8 222.4,190.2 149.6,190.2 127.0,120.8" fill="none" stroke="#274156" stroke-width="3"/>
+<polyline points="186.0,78.0 222.4,190.2 127.0,120.8 245.0,120.8 149.6,190.2 186.0,78.0" fill="none" stroke="#b8860b" stroke-width="2"/>
+<circle cx="186.0" cy="78.0" r="6" fill="#8c2f39"/>
+<circle cx="245.0" cy="120.8" r="6" fill="#8c2f39"/>
+<circle cx="222.4" cy="190.2" r="6" fill="#8c2f39"/>
+<circle cx="149.6" cy="190.2" r="6" fill="#8c2f39"/>
+<circle cx="127.0" cy="120.8" r="6" fill="#8c2f39"/>
+<text x="186" y="84" text-anchor="middle" font-family="Georgia,serif" font-size="17" letter-spacing="3" fill="#8c2f39">CORREIO DOS GRUPOS</text>
+<text x="74" y="238" font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#8c2f39">60</text>
+<text x="298" y="238" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#6b6250">cat. 372.05</text>
+<text x="380" y="104" font-family="Georgia,serif" font-size="44" font-weight="bold" fill="#33302a">ARA 372</text>
+<text x="382" y="140" font-family="Georgia,serif" font-size="20" fill="#274156">Teoria computacional de grupos</text>
+<text x="382" y="168" font-family="Georgia,serif" font-size="20" font-style="italic" fill="#6b6250">em GAP — colecionando simetrias,</text>
+<text x="382" y="194" font-family="Georgia,serif" font-size="20" font-style="italic" fill="#6b6250">selo a selo</text>
+<text x="382" y="232" font-family="monospace" font-size="14" fill="#8c2f39">S4 · A5 · D8 · Q8 · PSL(2,5)</text>
+</svg>
