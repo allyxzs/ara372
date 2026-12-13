@@ -1,0 +1,2 @@
+*.g linguist-detectable=true linguist-language=GAP
+assets/*.svg linguist-detectable=false
